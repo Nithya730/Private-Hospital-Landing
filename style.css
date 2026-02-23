@@ -1,0 +1,161 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* =========================
+   HERO (Mobile First)
+========================= */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* SERVICES */
+.services {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.services h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.service-cards {
+  display: flex;
+  flex-direction: column;   /* Stack on mobile */
+  gap: 20px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  background: #e9f5ff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.testimonial-box {
+  margin: 20px 0;
+  font-style: italic;
+}
+
+/* CTA */
+.cta {
+  background: #007ea7;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* =========================
+   TABLET (768px)
+========================= */
+@media (min-width: 768px) {
+
+  .hero {
+    padding: 100px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .services h2 {
+    font-size: 28px;
+  }
+
+  .service-cards {
+    flex-direction: row;   /* Horizontal layout */
+    justify-content: center;
+  }
+
+  .card {
+    width: 220px;
+  }
+}
+
+/* =========================
+   DESKTOP (1024px)
+========================= */
+@media (min-width: 1024px) {
+
+  .hero {
+    padding: 140px 20px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero p {
+    font-size: 20px;
+  }
+
+  .services {
+    padding: 60px 40px;
+  }
+
+  .services h2 {
+    font-size: 32px;
+  }
+
+  .card {
+    width: 250px;
+  }
+
+  .testimonial-box {
+    max-width: 600px;
+    margin: 20px auto;
+  }
+}
